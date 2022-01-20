@@ -1,0 +1,1 @@
+&copy; infina - 2022
